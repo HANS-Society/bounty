@@ -1,5 +1,5 @@
 name: Bug report (Daily bug bounty)
-description: A flaw in the HANS app's front end. Not a security weakness: those are reported privately.
+description: "A flaw in the HANS app's front end. A security weakness is never reported here."
 title: "Bug: "
 body:
   - type: markdown
