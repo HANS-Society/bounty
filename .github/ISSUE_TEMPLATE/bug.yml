@@ -1,0 +1,61 @@
+name: Bug report (Daily bug bounty)
+description: A flaw in the HANS app's front end. Not a security weakness: those are reported privately.
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One bug per report. Send it from the GitHub account linked to your HANS profile, and wait until it is judged before you send the next one.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page's address.
+      placeholder: https://app.joinhans.io/...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15, Safari 18
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What you saw
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Screenshot or recording
+      description: Drag the file in.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you send
+      options:
+        - label: This is not a security weakness.
+          required: true
+        - label: I used only my own account.
+          required: true

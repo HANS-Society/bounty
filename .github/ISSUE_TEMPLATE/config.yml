@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security weakness (Daily security hardening)
+    url: https://github.com/HANS-Society/bounty/security/advisories/new
+    about: Report it privately. Never in an issue.
+  - name: The bounties today
+    url: https://app.joinhans.io/factory
+    about: Each day's pool, what is left, the grade table and the targets.
