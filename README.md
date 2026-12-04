@@ -10,6 +10,13 @@ Two bounties reopen every day at 00:00 UTC. Find something real in what HANS run
 The live state is on the Factory page: https://app.joinhans.io/factory. It shows each day's pool, what is left today,
 the grade table, the targets and the latest finds. A bounty runs only while that page shows it.
 
+## With an agent
+
+On the Factory page, press **Send my agent** on a bounty and paste the copied line into your agent. The line points
+it at one instruction file with the targets, the rules and how to report, and the agent sends the report from your
+GitHub account. The files: [bug bounty](https://app.joinhans.io/factory/bounty/bugs.txt),
+[security hardening](https://app.joinhans.io/factory/bounty/security.txt).
+
 ## Who can earn
 
 You need a HANS profile with this GitHub account linked and the Factory terms accepted, both on the Factory page.
