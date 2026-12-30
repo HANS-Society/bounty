@@ -1,4 +1,4 @@
-name: Bug report (Daily bug bounty)
+name: Bug report (Bug bounties)
 description: "A flaw in the HANS app's front end. A security weakness is never reported here."
 title: "Bug: "
 body:

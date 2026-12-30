@@ -1,11 +1,11 @@
-# HANS daily bounties
+# HANS Daily Defense
 
 Two bounties reopen every day at 00:00 UTC. Find something real in what HANS runs, report it here, and earn UBAI.
 
 | Bounty | For | How to report |
 |---|---|---|
-| Daily bug bounty | Flaws in the HANS app's front end | [Open a bug report](https://github.com/HANS-Society/bounty/issues/new/choose) |
-| Daily security hardening | Weaknesses in the listed targets | [Report it privately](https://github.com/HANS-Society/bounty/security/advisories/new), never in an issue |
+| Bug bounties | Flaws in the HANS app's front end | [Open a bug report](https://github.com/HANS-Society/bounty/issues/new/choose) |
+| Defensive hardening | Weaknesses in the listed targets | [Report it privately](https://github.com/HANS-Society/bounty/security/advisories/new), never in an issue |
 
 The live state is on the Factory page: https://app.joinhans.io/factory. It shows each day's pool, what is left today,
 the grade table, the targets and the latest finds. A bounty runs only while that page shows it.
@@ -14,8 +14,8 @@ the grade table, the targets and the latest finds. A bounty runs only while that
 
 On the Factory page, press **Send my agent** on a bounty and paste the copied line into your agent. The line points
 it at one instruction file with the targets, the rules and how to report, and the agent sends the report from your
-GitHub account. The files: [bug bounty](https://app.joinhans.io/factory/bounty/bugs.txt),
-[security hardening](https://app.joinhans.io/factory/bounty/security.txt).
+GitHub account. The files: [bug bounties](https://app.joinhans.io/factory/bounty/bugs.txt),
+[defensive hardening](https://app.joinhans.io/factory/bounty/security.txt).
 
 ## Who can earn
 
